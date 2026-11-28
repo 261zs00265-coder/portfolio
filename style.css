@@ -1,77 +1,129 @@
-/* --------------------
-        全体
--------------------- */
 
-:root {
-  --theme-color: #00a0a0;
-}
-
+/* 全体 */
 * {
   box-sizing: border-box;
 }
 
-html, body {
-  width: 100%;
-  height: 100%;
-}
-
 body {
   margin: 0;
-  padding: 30px;
-  color: #333;
+  padding: 40px 20px;
+  background: #f4f9ef;
+  color: #465346;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-/* --------------------
-        見出し
--------------------- */
-
-h1, h2, h3 {
-  color: var(--theme-color);
-  border-bottom: dashed 0.1em var(--theme-color);
+/* メインタイトル */
+h1 {
+  text-align: center;
+  font-size: 42px;
+  color: #6b9b50;
+  margin-bottom: 25px;
+  letter-spacing: 3px;
 }
 
-/* --------------------
-        リンク
--------------------- */
-
-a {
-  color: var(--theme-color);
-  text-decoration: none;
+/* プロフィール画像 */
+img {
+  display: block;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 0 auto 40px;
+  border: 6px solid white;
+  box-shadow: 0 4px 15px rgba(100, 140, 70, 0.2);
 }
 
-/* --------------------
-        リスト
--------------------- */
+/* セクションタイトル */
+h2 {
+  color: #608d48;
+  font-size: 26px;
+  border-bottom: 3px solid #c9dfb9;
+  padding-bottom: 8px;
+  margin-top: 40px;
+}
 
+h3 {
+  color: #759d5c;
+  font-size: 20px;
+  margin-top: 30px;
+  padding-left: 12px;
+  border-left: 5px solid #b8d69f;
+}
+
+/* 文章 */
+p {
+  background: white;
+  padding: 18px 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(100, 140, 70, 0.06);
+}
+
+/* リスト */
 ul {
-  list-style: none;
-}
-li:before {
-  content: "★";
-  color: var(--theme-color);
+  background: white;
+  padding: 15px 20px 15px 45px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(100, 140, 70, 0.06);
 }
 
-/* --------------------
-          表
--------------------- */
+li {
+  padding: 4px 0;
+}
 
+li::marker {
+  color: #8dbb70;
+}
+
+/* テーブル */
 table {
-  border-spacing: 0;
+  width: 100%;
   border-collapse: collapse;
-  border: solid 1px #f0f0f0;
-  min-width: 70%;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(100, 140, 70, 0.08);
+  margin: 15px 0;
 }
-tr {
-  background-color: #fff;
-}
-tr:nth-child(2n) {
-  background-color: #f9f9f9;
-}
-th {
-  background: var(--theme-color);
-  color: #fff;
-}
+
 th, td {
-  border: solid 1px #f0f0f0;
-  padding: 0.5rem;
+  padding: 13px 18px;
+  text-align: left;
+  border-bottom: 1px solid #e8f0e2;
+}
+
+th {
+  background: #e4f0da;
+  color: #587b45;
+  width: 35%;
+}
+
+tr:last-child th,
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* リンク */
+a {
+  color: #639b4b;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+a:hover {
+  color: #a0c878;
+  text-decoration: underline;
+}
+
+/* 動画・埋め込み */
+iframe {
+  display: block;
+  max-width: 100%;
+  border: none;
+  border-radius: 14px;
+  margin: 15px auto;
+  box-shadow: 0 4px 15px rgba(80, 120, 60, 0.12);
 }
