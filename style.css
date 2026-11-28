@@ -36,6 +36,62 @@ img {
   box-shadow: 0 4px 15px rgba(100, 140, 70, 0.2);
 }
 
+/* タブメニュー */
+.tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #c9dfb9;
+}
+
+.tab {
+  padding: 12px 25px;
+  background: #e4f0da;
+  color: #759d5c;
+  border: none;
+  border-radius: 10px 10px 0 0;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.tab:hover {
+  background: #c9dfb9;
+  color: #587b45;
+}
+
+/* 選択中のタブ */
+.tab.active {
+  background: #8dbb70;
+  color: white;
+}
+
+/* タブの中身 */
+.tab-content {
+  display: none;
+  animation: fadeIn 0.3s ease;
+}
+
+.tab-content.active {
+  display: block;
+}
+
+/* タブ切り替え時のアニメーション */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 /* セクションタイトル */
 h2 {
   color: #608d48;
